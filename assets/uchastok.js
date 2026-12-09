@@ -45,10 +45,13 @@
     ['kids', 'Детям', 'kids', 0, 'детская площадка'], ['beach', 'Пляж', 'beach', 0, 'пляж'], ['sport', 'Спорт', 'sport', 0, 'спортплощадка']];
   var HOTEL_CLS = [['eco', 'Эконом'], ['comfort', 'Комфорт'], ['premium', 'Премиум']];
   var HOUSE_GOAL = [['sell', 'Продавать'], ['rent', 'Сдавать'], ['self', 'Для себя']];
-  var REGION = [['ik', 'Иссык-Куль'], ['bish', 'Бишкек и пригород'], ['chui', 'Чуйская область'], ['mount', 'Горы или ущелье'], ['other', 'Другой регион']];
+  /* Где участок: [ключ, подпись на кнопке, как написать в сообщении] */
+  var REGION = [['bish', 'Бишкек и пригород', 'Бишкек и пригород'], ['osh', 'Ош', 'город Ош'], ['chui', 'Чуйская', 'Чуйская область'], ['ik', 'Иссык-Кульская', 'Иссык-Кульская область'],
+    ['naryn', 'Нарынская', 'Нарынская область'], ['talas', 'Таласская', 'Таласская область'], ['ja', 'Джалал-Абадская', 'Джалал-Абадская область'], ['oshobl', 'Ошская', 'Ошская область'],
+    ['batken', 'Баткенская', 'Баткенская область'], ['other', 'Другое место', 'другое место']];
   var AREA = [['s10', 'До 10 соток'], ['s50', '10–50 соток'], ['ha1', '0,5–1 га'], ['ha5', '1–5 га'], ['big', 'Больше 5 га'], ['unk', 'Не знаю']];
   var HAVE = [['road', 'Дорога'], ['power', 'Электричество'], ['water', 'Вода'], ['sewer', 'Канализация'], ['docs', 'Документы на землю'], ['none', 'Пока ничего', 'only']];
-  var MONEY = [['own', 'Свои средства'], ['mix', 'Свои и инвестора'], ['inv', 'Ищу инвестора'], ['loan', 'Кредит банка'], ['tbd', 'Пока не считали']];
+  var MONEY = [['own', 'Свои средства'], ['mix', 'Свои и инвестора'], ['fund', 'Фонды и гранты'], ['inv', 'Ищу инвестора'], ['loan', 'Кредит банка'], ['tbd', 'Пока не считали']];
   /* Счётчики: [мин, макс, шаг, по умолчанию] */
   var CNT = { 'hotel.floors': [1, 30, 1, 3], 'hotel.rooms': [5, 500, 5, 30], 'houses.n': [1, 500, 1, 10], 'rc.floors': [1, 40, 1, 9], 'rc.blocks': [1, 30, 1, 1], 'food.seats': [10, 500, 10, 40] };
   REST.forEach(function (r) { if (r[3]) CNT['rest.' + r[0]] = [1, 300, 1, r[3]]; });
@@ -110,7 +113,8 @@
   }
   function message() {
     var L = ['Здравствуйте. Ответы из опроса на сайте SEVEN 3D.', 'Хочу построить: ' + objectText() + '.'];
-    var site = [label(REGION, st.region), st.area === 'unk' ? 'площадь не знаю' : label(AREA, st.area)].filter(Boolean);
+    var reg = REGION.filter(function (r) { return r[0] === st.region; })[0];
+    var site = [reg ? reg[2] : '', st.area === 'unk' ? 'площадь не знаю' : label(AREA, st.area)].filter(Boolean);
     if (site.length) L.push('Участок: ' + site.join(', ') + '.');
     if (st.have.length) L.push('На участке есть: ' + (has(st.have, 'none') ? 'пока ничего' : st.have.map(function (k) { return low(label(HAVE, k)); }).join(', ')) + '.');
     if (st.money) L.push('Деньги: ' + low(label(MONEY, st.money)) + '.');
@@ -159,7 +163,7 @@
       case 'houses': return h1('Сколько домов?') + counter('houses.n', 'Домов') + chips('goal', HOUSE_GOAL, 'Для чего') + adv();
       case 'rc': return h1('Какой будет комплекс?') + counter('rc.floors', 'Этажей') + counter('rc.blocks', 'Домов') + adv();
       case 'food': return h1('На сколько гостей?') + counter('food.seats', 'Посадочных мест') + adv();
-      case 'region': return h1('Где участок?') + opts('region', REGION);
+      case 'region': return h1('Где участок?') + opts('region', REGION, false, 'g2');
       case 'area': return h1('Какая площадь участка?') + opts('area', AREA, false, 'g2');
       case 'have': return h1('Что уже есть на участке?') + opts('have', HAVE, true, 'g2');
       case 'money': return h1('На какие деньги строить?') + opts('money', MONEY);
