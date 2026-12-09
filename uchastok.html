@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Что построить на вашем участке — опрос SEVEN 3D</title>
-<meta name="description" content="Отметьте, что хотите построить, — вопросы подстроятся под ваш объект. В конце — чек-лист, что проверить до проекта, и сообщение нам в WhatsApp: предложим идеи и посчитаем стоимость проекта.">
+<title>Что построить на вашем участке — SEVEN 3D</title>
+<meta name="description" content="Несколько коротких вопросов — и мы предложим, что построить на вашем участке, и посчитаем стоимость проекта.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="Что построить на вашем участке — опрос SEVEN 3D">
-<meta property="og:description" content="Около двух минут. В конце — чек-лист, что проверить до проекта, а мы предложим идеи и посчитаем стоимость проекта.">
+<meta property="og:title" content="Что построить на вашем участке — SEVEN 3D">
+<meta property="og:description" content="Пара минут: выберите, что хотите построить. Предложим идеи и посчитаем стоимость проекта.">
 <meta property="og:image" content="https://temirlan2994.github.io/seven3d-site/assets/img/og-uchastok-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,166 +18,88 @@
 <link rel="icon" type="image/png" href="assets/img/sign-white.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Manrope:wght@400;600&amp;family=Unbounded:wght@300;400&amp;display=swap">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Manrope:wght@400;600&amp;family=Unbounded:wght@300&amp;display=swap">
 <style>
-.ck-sec{padding-top:28px}
-.ck-sec .head{gap:12px}
-.ck-sec .lead{font-size:16px}
-.ck-sec .bf-step{gap:16px}
-.ck-why{padding:12px 14px;border-left:2px solid var(--steel);color:var(--light-grey)}
-.ck-why b{font-weight:600;color:var(--white)}
-.ck-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.ck-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:104px;padding:14px;border:1px solid var(--line);border-radius:4px;background:var(--graphite);color:var(--white);font:600 14px/1.3 var(--sans);text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
-.ck-tiles-s .ck-tile{min-height:92px;gap:10px}
-.ck-tile:hover{border-color:var(--white)}
-.ck-tile-i svg{display:block;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-.ck-tile-l{padding-right:20px}
-.ck-tick{position:absolute;top:10px;right:10px;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border:1.5px solid var(--line);border-radius:9999px;color:transparent}
-.ck-tick .ico{width:14px;height:14px;stroke-width:2.6}
-.ck-tile.is-on{background:var(--white);border-color:var(--white);color:var(--graphite)}
-.ck-tile.is-on .ck-tick{background:var(--graphite);border-color:var(--graphite);color:var(--white)}
-.ck-tile.ck-wide{grid-column:1/-1;min-height:64px;flex-direction:row;align-items:center;justify-content:flex-start}
-.ck-tile.ck-wide .ck-tile-i svg{width:26px;height:26px}
-.ck-group{display:flex;flex-direction:column;gap:10px}
-.ck-glabel{margin:0;font-size:13px;font-weight:600;color:var(--dim)}
-.ck-chips{display:flex;flex-wrap:wrap;gap:8px}
-.ck-chip{min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:9999px;background:var(--graphite);color:var(--white);font:600 14px/1.2 var(--sans);cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
-.ck-chip:hover{border-color:var(--white)}
-.ck-chip.is-on{background:var(--white);border-color:var(--white);color:var(--graphite)}
-.ck-cnt{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border:1px solid var(--steel);border-radius:4px;background:var(--graphite)}
-.ck-cnt-top,.ck-cnt-bot{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.ck-cnt-l{font-size:15px;font-weight:600;color:var(--white)}
-.ck-step{display:flex;align-items:center;gap:2px;flex:none}
-.ck-step button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:9999px;background:none;color:var(--white);font:400 22px/1 var(--sans);cursor:pointer}
-.ck-step button:hover{border-color:var(--white)}
-.ck-step button:disabled{opacity:.3;cursor:default}
-.ck-step input{width:62px;height:44px;padding:0;border:0;background:none;color:var(--white);font:400 20px/1 var(--mono);text-align:center;-moz-appearance:textfield;appearance:textfield}
-.ck-step input::-webkit-outer-spin-button,.ck-step input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.ck-step input:focus{outline:1px solid var(--white);border-radius:4px}
-.ck-cnt.is-adv .ck-step{opacity:.3}
-.ck-unit{font-size:13px;color:var(--dim)}
-.ck-adv{flex:none;min-height:36px;padding:6px 12px;border:1px dashed var(--line);border-radius:9999px;background:none;color:var(--light-grey);font:600 13px/1.2 var(--sans);cursor:pointer}
-.ck-adv.is-on{border-style:solid;border-color:var(--white);background:var(--white);color:var(--graphite)}
-.ck-list{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.ck-list li{position:relative;padding-left:18px;font-size:14px;line-height:1.5;color:var(--light-grey)}
-.ck-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:9999px;background:var(--light-grey)}
-.ck-list b{font-weight:600;color:var(--white)}
-.ck-sum{list-style:none;margin:0;padding:0}
-.ck-sum li{display:flex;flex-direction:column;gap:3px;padding:11px 0;border-top:1px solid var(--steel)}
-.ck-sum li:first-child{border-top:0;padding-top:0}
-.ck-sum span{font-size:13px;color:var(--dim)}
-.ck-sum b{font-size:15px;font-weight:600;line-height:1.45;color:var(--white)}
-.ck-cnt-bot{justify-content:flex-start}
-.ck-sec .bf-bubble{max-height:240px;overflow-y:auto}
-.ck-how{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:ck}
-.ck-how li{display:flex;gap:14px;font-size:15px;line-height:1.5;color:var(--light-grey)}
-.ck-how li span{flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.14em;line-height:1.9;color:var(--dim)}
-.ck-how b{font-weight:600;color:var(--white)}
-@container bf (min-width:560px){.ck-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:1000px){.ck-sec{padding-top:56px}}
+:root{--g:#0e0f11;--c:#16181b;--s:#2a2d32;--l:#3a3d42;--lg:#dbdbdb;--dim:#8d9199;--w:#fff;--r:#ff0009;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--disp:'Unbounded','Manrope',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--g);color:var(--w);font-family:var(--sans);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+button,input,a{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+.app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:520px;margin:0 auto;padding:0 16px env(safe-area-inset-bottom)}
+.bar{display:flex;align-items:center;justify-content:space-between;flex:none;height:56px}
+.bar a{display:flex}
+.bar img{display:block;height:20px;width:auto}
+.num{font:400 12px/1 var(--mono);letter-spacing:.12em;color:var(--lg)}
+.prog{display:flex;gap:4px;flex:none;margin:0 0 22px}
+.prog i{flex:1;height:4px;border-radius:2px;background:var(--s);transition:background-color .25s}
+.prog i.done{background:var(--lg)}
+.prog i.now{background:var(--r)}
+.body{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+.body.in{animation:in .28s ease both}
+@keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+h1{margin:0;font:300 24px/1.22 var(--disp);letter-spacing:-.01em}
+h1:focus{outline:none}
+.sub{margin:-4px 0 2px;font-size:14px;line-height:1.4;color:var(--dim)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:10px;min-height:108px;padding:14px;border:1px solid var(--l);border-radius:10px;background:var(--c);font-weight:600;font-size:15px;line-height:1.25;text-align:left;transition:background-color .15s,border-color .15s,color .15s}
+.g3 .tile{min-height:86px;padding:12px 6px 10px;align-items:center;justify-content:center;gap:8px;font-size:13px;text-align:center}
+.tile svg{display:block;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.g3 .tile svg{width:28px;height:28px}
+.tile.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.tick{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;width:18px;height:18px;border:1.5px solid var(--l);border-radius:50%;color:transparent}
+.tick svg{width:12px;height:12px;stroke-width:3}
+.tile.on .tick{background:var(--g);border-color:var(--g);color:var(--w)}
+.list{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:0 16px;border:1px solid var(--l);border-radius:10px;background:var(--c);font-weight:600;font-size:15px;line-height:1.25;text-align:left;transition:background-color .15s,border-color .15s,color .15s}
+.g2 .opt{padding:0 12px;font-size:14px}
+.opt svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.6}
+.opt.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.box{flex:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border:1.5px solid var(--l);border-radius:5px;color:transparent}
+.box svg{width:13px;height:13px;stroke-width:3;opacity:1}
+.opt.on .box{background:var(--g);border-color:var(--g);color:var(--w)}
+.cr{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;padding:6px 8px 6px 16px;border:1px solid var(--s);border-radius:10px;background:var(--c)}
+.cr label{font-weight:600;font-size:15px;line-height:1.25}
+.st{display:flex;align-items:center;flex:none}
+.st button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--l);border-radius:50%;background:none;font-size:22px;line-height:1}
+.st button:disabled{opacity:.3;cursor:default}
+.st input{width:58px;height:44px;padding:0;border:0;background:none;font:400 19px/1 var(--mono);text-align:center;-moz-appearance:textfield;appearance:textfield}
+.st input::-webkit-outer-spin-button,.st input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.gl{margin:4px 0 -4px;font-size:13px;font-weight:600;color:var(--dim)}
+.chips{display:flex;gap:8px}
+.chip{flex:1;min-height:46px;padding:0 8px;border:1px solid var(--l);border-radius:9999px;background:var(--c);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
+.chip.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.adv{align-self:flex-start;padding:8px 0;border:0;background:none;color:var(--lg);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;min-height:76px;border-top:1px solid var(--s)}
+.back{padding:12px 4px;border:0;background:none;color:var(--lg);font-weight:600;font-size:15px}
+.back[hidden]{display:block;visibility:hidden}
+.next{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border:0;border-radius:9999px;background:var(--w);color:var(--g);font-weight:600;font-size:16px}
+.next:disabled{opacity:.3;cursor:default}
+.next svg,.wa svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fin{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding-bottom:20px}
+.fin .mark{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--w);color:var(--g)}
+.fin .mark svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fin h1{font-size:28px}
+.fin p{margin:0;font-size:16px;line-height:1.5;color:var(--lg)}
+.wa{display:flex;align-items:center;justify-content:center;gap:12px;height:60px;margin-top:6px;border-radius:9999px;background:var(--w);color:var(--g);font-weight:600;font-size:17px;text-decoration:none}
+.wa svg{width:22px;height:22px}
+.small{margin:0;font-size:13px;line-height:1.45;color:var(--dim)}
+.small a{color:var(--lg)}
+.body[data-step="restN"]{gap:8px}
+.body[data-step="restN"] .cr{min-height:52px;padding-top:3px;padding-bottom:3px}
+@media (max-height:640px){.tile{min-height:92px}.g3 .tile{min-height:74px}.opt{min-height:48px}.cr{min-height:54px}h1{font-size:22px}.prog{margin-bottom:16px}}
+@media (prefers-reduced-motion:reduce){.body.in{animation:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Перейти к содержанию</a>
-<div class="page" lang="ru" data-page="uchastok" data-build="site">
-
-<header class="top">
-<div class="wrap top-in">
-<a class="logo" href="index.html" aria-label="SEVEN 3D — на главную"><img src="assets/img/logo.png" alt="SEVEN 3D" width="160" height="32"></a>
-<nav class="nav" aria-label="Разделы">
-<a href="index.html">Главная</a>
-<a href="index.html#contacts">Контакты</a>
-</nav>
-<div class="top-cta">
-<a class="btn btn-o top-btn" href="index.html#brief">Обсудить проект</a>
-<button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="b-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="b-close" d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<div class="app" id="app">
+<div class="bar"><a href="index.html" aria-label="SEVEN 3D — на сайт"><img src="assets/img/logo.png" alt="SEVEN 3D" width="160" height="32"></a><span class="num" id="num" aria-live="polite"></span></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<main class="body" id="body"><noscript><p class="small">Чтобы пройти опрос, включите JavaScript — или напишите нам в WhatsApp: <a href="https://wa.me/996223775776">+996 223 775 776</a>.</p></noscript></main>
+<div class="foot" id="foot"></div>
 </div>
-</div>
-<nav class="menu" id="menu" aria-label="Меню" hidden>
-<div class="wrap">
-<p class="menu-h">Направления</p>
-<a href="investicii.html">Привлечь инвестиции</a>
-<a href="nedvizhimost.html">Продать недвижимость</a>
-<a href="proizvodstvo.html">Презентовать производство или инфраструктуру</a>
-<a href="reklama.html">Реклама для бизнеса</a>
-<p class="menu-h">Студия</p>
-<a href="index.html">Главная</a>
-<a href="index.html#brief">Обсудить проект</a>
-<a href="https://wa.me/996223775776" target="_blank" rel="noopener">WhatsApp +996 223 775 776</a>
-</div>
-</nav>
-</header>
-
-<main id="main">
-
-<section class="sec ck-sec" aria-labelledby="ck-title">
-<div class="wrap bgrid">
-<div class="bgrid-head head">
-<p class="tag">Опрос · около двух минут</p>
-<h1 class="d2" id="ck-title">Что построить на вашем участке</h1>
-<p class="lead">Отметьте, что хотите построить, — вопросы подстроятся. В конце получите чек-лист по участку, а мы в WhatsApp предложим идеи и посчитаем стоимость проекта.</p>
-</div>
-<div class="bgrid-form">
-<div class="bf" id="ck" aria-live="off">
-<noscript><p class="bf-ok">Чтобы пройти опрос, включите JavaScript — или просто напишите нам в WhatsApp: <a href="https://wa.me/996223775776">+996 223 775 776</a>.</p></noscript>
-</div>
-</div>
-<div class="bgrid-contacts">
-<p class="tag">Как это работает</p>
-<ol class="ck-how">
-<li><span>01</span><div><b>Выберите объект.</b> Гостиница, база отдыха, коттеджи — вопросы подстроятся: этажи, домики, сколько штук.</div></li>
-<li><span>02</span><div><b>Расскажите про участок.</b> Где он, какой площади и что на нём уже есть.</div></li>
-<li><span>03</span><div><b>Отправьте ответы в WhatsApp.</b> Предложим, что можно построить, и посчитаем стоимость проекта.</div></li>
-</ol>
-<p class="small">Сайт никуда не отправляет ответы: они остаются в вашем браузере, пока вы сами не отправите сообщение. <a href="politika.html">Политика конфиденциальности</a>.</p>
-<p class="small">Источники: о запрете принимать туристов без очистных — Economist.kg, 19.05.2025; о росте числа баз на Иссык-Куле — Economist.kg, 13.10.2025.</p>
-</div>
-</div>
-</section>
-
-</main>
-
-<footer class="ftr">
-<div class="wrap">
-<div class="ftr-grid">
-<div class="ftr-brand">
-<img src="assets/img/logo.png" alt="SEVEN 3D" width="160" height="32">
-</div>
-<nav class="ftr-col" aria-label="Направления">
-<p class="ftr-h">Направления</p>
-<a href="investicii.html">Привлечь инвестиции</a>
-<a href="nedvizhimost.html">Продать недвижимость</a>
-<a href="proizvodstvo.html">Презентовать производство или инфраструктуру</a>
-<a href="reklama.html">Реклама для бизнеса</a>
-</nav>
-<nav class="ftr-col" aria-label="Студия">
-<p class="ftr-h">Студия</p>
-<a href="index.html">Главная</a>
-<a href="index.html#process">Как мы работаем</a>
-<a href="index.html#about">О студии</a>
-<a href="index.html#faq">Вопросы</a>
-<a href="politika.html">Политика конфиденциальности</a>
-</nav>
-<div class="ftr-col">
-<p class="ftr-h">Контакты</p>
-<a href="https://wa.me/996223775776" target="_blank" rel="noopener">WhatsApp +996 223 775 776</a>
-<a href="mailto:sevendesign3d@gmail.com">sevendesign3d@gmail.com</a>
-<span>Работаем с 10:00 до 19:00</span>
-<a href="https://go.2gis.com/CwyKy" target="_blank" rel="noopener">Бишкек — адрес в 2ГИС</a>
-<a href="https://instagram.com/seven.3d" target="_blank" rel="noopener">Instagram @seven.3d</a>
-</div>
-</div>
-<div class="ftr-bot">
-<p class="small">© 2026 ОсОО «Севен Дизайн» · Всё для презентации бизнеса и проектов</p>
-<p class="small">Изображения — концептуальные визуализации, финальная реализация может отличаться.</p>
-</div>
-</div>
-</footer>
-
-</div>
-
 <script src="assets/uchastok.js" defer></script>
-<script src="assets/site.js" defer></script>
 </body>
 </html>
