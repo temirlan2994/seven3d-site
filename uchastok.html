@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Что проверить на участке до проекта — чек-лист SEVEN 3D</title>
-<meta name="description" content="14 коротких вопросов о вашем участке: дорога, вода, свет, стоки, рельеф, цель. Ответы уйдут нам в WhatsApp — подскажем, что можно построить и с чего начать.">
+<title>Что построить на вашем участке — опрос SEVEN 3D</title>
+<meta name="description" content="Отметьте, что хотите построить, — вопросы подстроятся под ваш объект. В конце — чек-лист, что проверить до проекта, и сообщение нам в WhatsApp: предложим идеи и посчитаем стоимость проекта.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="Что проверить на участке до проекта — чек-лист SEVEN 3D">
-<meta property="og:description" content="14 коротких вопросов о вашем участке. Ответы уйдут нам в WhatsApp — подскажем, что можно построить и с чего начать.">
-<meta property="og:image" content="https://temirlan2994.github.io/seven3d-site/assets/img/og-uchastok.jpg">
+<meta property="og:title" content="Что построить на вашем участке — опрос SEVEN 3D">
+<meta property="og:description" content="Около двух минут. В конце — чек-лист, что проверить до проекта, а мы предложим идеи и посчитаем стоимость проекта.">
+<meta property="og:image" content="https://temirlan2994.github.io/seven3d-site/assets/img/og-uchastok-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,17 +24,57 @@
 .ck-sec{padding-top:28px}
 .ck-sec .head{gap:12px}
 .ck-sec .lead{font-size:16px}
-.ck-sec .bf-step{gap:14px}
+.ck-sec .bf-step{gap:16px}
 .ck-why{padding:12px 14px;border-left:2px solid var(--steel);color:var(--light-grey)}
 .ck-why b{font-weight:600;color:var(--white)}
+.ck-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ck-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:104px;padding:14px;border:1px solid var(--line);border-radius:4px;background:var(--graphite);color:var(--white);font:600 14px/1.3 var(--sans);text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+.ck-tiles-s .ck-tile{min-height:92px;gap:10px}
+.ck-tile:hover{border-color:var(--white)}
+.ck-tile-i svg{display:block;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.ck-tile-l{padding-right:20px}
+.ck-tick{position:absolute;top:10px;right:10px;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border:1.5px solid var(--line);border-radius:9999px;color:transparent}
+.ck-tick .ico{width:14px;height:14px;stroke-width:2.6}
+.ck-tile.is-on{background:var(--white);border-color:var(--white);color:var(--graphite)}
+.ck-tile.is-on .ck-tick{background:var(--graphite);border-color:var(--graphite);color:var(--white)}
+.ck-tile.ck-wide{grid-column:1/-1;min-height:64px;flex-direction:row;align-items:center;justify-content:flex-start}
+.ck-tile.ck-wide .ck-tile-i svg{width:26px;height:26px}
+.ck-group{display:flex;flex-direction:column;gap:10px}
+.ck-glabel{margin:0;font-size:13px;font-weight:600;color:var(--dim)}
+.ck-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ck-chip{min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:9999px;background:var(--graphite);color:var(--white);font:600 14px/1.2 var(--sans);cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+.ck-chip:hover{border-color:var(--white)}
+.ck-chip.is-on{background:var(--white);border-color:var(--white);color:var(--graphite)}
+.ck-cnt{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border:1px solid var(--steel);border-radius:4px;background:var(--graphite)}
+.ck-cnt-top,.ck-cnt-bot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ck-cnt-l{font-size:15px;font-weight:600;color:var(--white)}
+.ck-step{display:flex;align-items:center;gap:2px;flex:none}
+.ck-step button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:9999px;background:none;color:var(--white);font:400 22px/1 var(--sans);cursor:pointer}
+.ck-step button:hover{border-color:var(--white)}
+.ck-step button:disabled{opacity:.3;cursor:default}
+.ck-step input{width:62px;height:44px;padding:0;border:0;background:none;color:var(--white);font:400 20px/1 var(--mono);text-align:center;-moz-appearance:textfield;appearance:textfield}
+.ck-step input::-webkit-outer-spin-button,.ck-step input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.ck-step input:focus{outline:1px solid var(--white);border-radius:4px}
+.ck-cnt.is-adv .ck-step{opacity:.3}
+.ck-unit{font-size:13px;color:var(--dim)}
+.ck-adv{flex:none;min-height:36px;padding:6px 12px;border:1px dashed var(--line);border-radius:9999px;background:none;color:var(--light-grey);font:600 13px/1.2 var(--sans);cursor:pointer}
+.ck-adv.is-on{border-style:solid;border-color:var(--white);background:var(--white);color:var(--graphite)}
 .ck-list{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
 .ck-list li{position:relative;padding-left:18px;font-size:14px;line-height:1.5;color:var(--light-grey)}
 .ck-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:9999px;background:var(--light-grey)}
 .ck-list b{font-weight:600;color:var(--white)}
-.ck-sec .bf-bubble{max-height:260px;overflow-y:auto}
-.ck-points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}
-.ck-points li{font-size:14px;line-height:1.5;color:var(--light-grey)}
-.ck-points li span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);margin-right:8px}
+.ck-sum{list-style:none;margin:0;padding:0}
+.ck-sum li{display:flex;flex-direction:column;gap:3px;padding:11px 0;border-top:1px solid var(--steel)}
+.ck-sum li:first-child{border-top:0;padding-top:0}
+.ck-sum span{font-size:13px;color:var(--dim)}
+.ck-sum b{font-size:15px;font-weight:600;line-height:1.45;color:var(--white)}
+.ck-cnt-bot{justify-content:flex-start}
+.ck-sec .bf-bubble{max-height:240px;overflow-y:auto}
+.ck-how{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:ck}
+.ck-how li{display:flex;gap:14px;font-size:15px;line-height:1.5;color:var(--light-grey)}
+.ck-how li span{flex:none;font-family:var(--mono);font-size:12px;letter-spacing:.14em;line-height:1.9;color:var(--dim)}
+.ck-how b{font-weight:600;color:var(--white)}
+@container bf (min-width:560px){.ck-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (min-width:1000px){.ck-sec{padding-top:56px}}
 </style>
 </head>
@@ -74,30 +114,23 @@
 <section class="sec ck-sec" aria-labelledby="ck-title">
 <div class="wrap bgrid">
 <div class="bgrid-head head">
-<p class="tag">Чек-лист · Участок</p>
-<h1 class="d2" id="ck-title">Что проверить на участке до проекта</h1>
-<p class="lead">14 коротких вопросов — около двух минут. Ответы соберутся в сообщение: отправите его нам в WhatsApp, и мы подскажем, что можно построить на участке и с чего начать.</p>
+<p class="tag">Опрос · около двух минут</p>
+<h1 class="d2" id="ck-title">Что построить на вашем участке</h1>
+<p class="lead">Отметьте, что хотите построить, — вопросы подстроятся. В конце получите чек-лист по участку, а мы в WhatsApp предложим идеи и посчитаем стоимость проекта.</p>
 </div>
 <div class="bgrid-form">
 <div class="bf" id="ck" aria-live="off">
-<noscript><p class="bf-ok">Чтобы пройти чек-лист, включите JavaScript — или просто напишите нам в WhatsApp: <a href="https://wa.me/996223775776">+996 223 775 776</a>.</p></noscript>
+<noscript><p class="bf-ok">Чтобы пройти опрос, включите JavaScript — или просто напишите нам в WhatsApp: <a href="https://wa.me/996223775776">+996 223 775 776</a>.</p></noscript>
 </div>
 </div>
 <div class="bgrid-contacts">
-<p class="tag">Что внутри</p>
-<ul class="ck-points">
-<li><span>01</span>Назначение земли</li>
-<li><span>02</span>Дорога</li>
-<li><span>03</span>Электричество</li>
-<li><span>04</span>Вода</li>
-<li><span>05</span>Стоки и очистные</li>
-<li><span>06</span>Близость к воде</li>
-<li><span>07</span>Рельеф и грунт</li>
-<li><span>08</span>Сезон</li>
-<li><span>09</span>Соседи и конкуренты</li>
-<li><span>10</span>Цель и деньги</li>
-</ul>
-<p class="small">Сайт ничего не сохраняет: ответы остаются в вашем браузере, пока вы сами не отправите сообщение. <a href="politika.html">Политика конфиденциальности</a>.</p>
+<p class="tag">Как это работает</p>
+<ol class="ck-how">
+<li><span>01</span><div><b>Выберите объект.</b> Гостиница, база отдыха, коттеджи — вопросы подстроятся: этажи, домики, сколько штук.</div></li>
+<li><span>02</span><div><b>Расскажите про участок.</b> Где он, какой площади и что на нём уже есть.</div></li>
+<li><span>03</span><div><b>Отправьте ответы в WhatsApp.</b> Предложим, что можно построить, и посчитаем стоимость проекта.</div></li>
+</ol>
+<p class="small">Сайт никуда не отправляет ответы: они остаются в вашем браузере, пока вы сами не отправите сообщение. <a href="politika.html">Политика конфиденциальности</a>.</p>
 <p class="small">Источники: о запрете принимать туристов без очистных — Economist.kg, 19.05.2025; о росте числа баз на Иссык-Куле — Economist.kg, 13.10.2025.</p>
 </div>
 </div>
