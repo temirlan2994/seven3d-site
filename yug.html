@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Участок на юге Кыргызстана — SEVEN 3D</title>
+<meta name="description" content="Несколько коротких вопросов про ваш участок в Оше, Джалал-Абаде или Баткене — предложим, что на нём построить, и посчитаем стоимость проекта.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Участок на юге Кыргызстана? — SEVEN 3D">
+<meta property="og:description" content="Пара минут: где участок и что хотите построить. Предложим идеи и посчитаем стоимость проекта.">
+<meta property="og:image" content="https://temirlan2994.github.io/seven3d-site/assets/img/og-yug.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0f11">
+<link rel="icon" type="image/png" href="assets/img/sign-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&amp;family=Manrope:wght@400;600&amp;family=Unbounded:wght@300&amp;display=swap">
+<style>
+:root{--g:#0e0f11;--c:#16181b;--s:#2a2d32;--l:#3a3d42;--lg:#dbdbdb;--dim:#8d9199;--w:#fff;--r:#ff0009;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--disp:'Unbounded','Manrope',sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--g);color:var(--w);font-family:var(--sans);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+button,input,a{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+.app{display:flex;flex-direction:column;height:100vh;height:100dvh;max-width:520px;margin:0 auto;padding:0 16px env(safe-area-inset-bottom)}
+.bar{display:flex;align-items:center;justify-content:space-between;flex:none;height:56px}
+.bar a{display:flex}
+.bar img{display:block;height:20px;width:auto}
+.num{font:400 12px/1 var(--mono);letter-spacing:.12em;color:var(--lg)}
+.prog{display:flex;gap:4px;flex:none;margin:0 0 22px}
+.prog i{flex:1;height:4px;border-radius:2px;background:var(--s);transition:background-color .25s}
+.prog i.done{background:var(--lg)}
+.prog i.now{background:var(--r)}
+.body{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:14px;padding-bottom:12px;-webkit-overflow-scrolling:touch}
+.body.in{animation:in .28s ease both}
+@keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+h1{margin:0;font:300 24px/1.22 var(--disp);letter-spacing:-.01em}
+h1:focus{outline:none}
+.sub{margin:-4px 0 2px;font-size:14px;line-height:1.4;color:var(--dim)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:10px;min-height:108px;padding:14px;border:1px solid var(--l);border-radius:10px;background:var(--c);font-weight:600;font-size:15px;line-height:1.25;text-align:left;transition:background-color .15s,border-color .15s,color .15s}
+.g3 .tile{min-height:86px;padding:12px 6px 10px;align-items:center;justify-content:center;gap:8px;font-size:13px;text-align:center}
+.tile svg{display:block;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.g3 .tile svg{width:28px;height:28px}
+.tile.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.tick{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;width:18px;height:18px;border:1.5px solid var(--l);border-radius:50%;color:transparent}
+.tick svg{width:12px;height:12px;stroke-width:3}
+.tile.on .tick{background:var(--g);border-color:var(--g);color:var(--w)}
+.list{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:54px;padding:0 16px;border:1px solid var(--l);border-radius:10px;background:var(--c);font-weight:600;font-size:15px;line-height:1.25;text-align:left;transition:background-color .15s,border-color .15s,color .15s}
+.g2 .opt{padding:0 12px;font-size:14px}
+.opt svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.6}
+.opt.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.box{flex:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;border:1.5px solid var(--l);border-radius:5px;color:transparent}
+.box svg{width:13px;height:13px;stroke-width:3;opacity:1}
+.opt.on .box{background:var(--g);border-color:var(--g);color:var(--w)}
+.cr{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;padding:6px 8px 6px 16px;border:1px solid var(--s);border-radius:10px;background:var(--c)}
+.cr label{font-weight:600;font-size:15px;line-height:1.25}
+.st{display:flex;align-items:center;flex:none}
+.st button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid var(--l);border-radius:50%;background:none;font-size:22px;line-height:1}
+.st button:disabled{opacity:.3;cursor:default}
+.st input{width:58px;height:44px;padding:0;border:0;background:none;font:400 19px/1 var(--mono);text-align:center;-moz-appearance:textfield;appearance:textfield}
+.st input::-webkit-outer-spin-button,.st input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.gl{margin:4px 0 -4px;font-size:13px;font-weight:600;color:var(--dim)}
+.chips{display:flex;gap:8px}
+.chip{flex:1;min-height:46px;padding:0 8px;border:1px solid var(--l);border-radius:9999px;background:var(--c);font-weight:600;font-size:14px;transition:background-color .15s,color .15s}
+.chip.on{background:var(--w);border-color:var(--w);color:var(--g)}
+.adv{align-self:flex-start;padding:8px 0;border:0;background:none;color:var(--lg);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;min-height:76px;border-top:1px solid var(--s)}
+.back{padding:12px 4px;border:0;background:none;color:var(--lg);font-weight:600;font-size:15px}
+.back[hidden]{display:block;visibility:hidden}
+.next{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border:0;border-radius:9999px;background:var(--w);color:var(--g);font-weight:600;font-size:16px}
+.next:disabled{opacity:.3;cursor:default}
+.next svg,.wa svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fin{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding-bottom:20px}
+.fin .mark{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--w);color:var(--g)}
+.fin .mark svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fin h1{font-size:28px}
+.fin p{margin:0;font-size:16px;line-height:1.5;color:var(--lg)}
+.wa{display:flex;align-items:center;justify-content:center;gap:12px;height:60px;margin-top:6px;border-radius:9999px;background:var(--w);color:var(--g);font-weight:600;font-size:17px;text-decoration:none}
+.wa svg{width:22px;height:22px}
+.small{margin:0;font-size:13px;line-height:1.45;color:var(--dim)}
+.small a{color:var(--lg)}
+.opt.two{min-height:62px;padding-top:9px;padding-bottom:9px}
+.opt small{display:block;margin-top:3px;font-weight:400;font-size:13px;line-height:1.3;color:var(--dim)}
+.opt small i{font-style:normal;white-space:nowrap}
+.opt.on small{color:var(--l)}
+.note{display:flex;align-items:flex-start;gap:12px;margin:0;padding:14px 16px;border:1px solid var(--s);border-radius:10px;background:var(--c);font-size:15px;line-height:1.45;color:var(--lg)}
+.note svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--r);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.body[data-step="restN"]{gap:8px}
+.body[data-step="restN"] .cr{min-height:52px;padding-top:3px;padding-bottom:3px}
+@media (max-height:640px){.opt.two{min-height:54px}.tile{min-height:92px}.g3 .tile{min-height:74px}.opt{min-height:48px}.cr{min-height:54px}h1{font-size:22px}.prog{margin-bottom:16px}}
+@media (prefers-reduced-motion:reduce){.body.in{animation:none}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+<div class="bar"><a href="index.html" aria-label="SEVEN 3D — на сайт"><img src="assets/img/logo.png" alt="SEVEN 3D" width="160" height="32"></a><span class="num" id="num" aria-live="polite"></span></div>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<main class="body" id="body"><noscript><p class="small">Чтобы пройти опрос, включите JavaScript — или напишите нам в WhatsApp: <a href="https://wa.me/996223775776">+996 223 775 776</a>.</p></noscript></main>
+<div class="foot" id="foot"></div>
+</div>
+<script src="assets/yug.js" defer></script>
+</body>
+</html>
